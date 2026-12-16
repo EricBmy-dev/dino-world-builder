@@ -1,0 +1,8 @@
+{
+  "name": "Dino Offline",
+  "description": "Classic no-connection dinosaur runner recreated with an interactive world lobby and five uniquely styled biomes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
